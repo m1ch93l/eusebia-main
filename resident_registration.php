@@ -427,7 +427,7 @@ footer {
         </div>
 
         <div class="form-card-body">
-            <form method="post" enctype="multipart/form-data" class="was-validated" novalidate>
+            <form id="regForm" method="post" enctype="multipart/form-data" class="was-validated" novalidate>
 
                 <!-- ── Personal Information ── -->
                 <div class="section-label">Personal Information</div>
@@ -669,7 +669,11 @@ footer {
 <!-- Scripts -->
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/offline_sync.js"></script>
 <script>
+    // Enable Offline Sync
+    attachOfflineSync('regForm', 'add_resident');
+
     // Password toggle
     $(".toggle-password").on("click", function () {
         $(this).toggleClass("fa-eye fa-eye-slash");
